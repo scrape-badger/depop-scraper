@@ -1,0 +1,64 @@
+{
+  "markets": [
+    {
+      "code": "us",
+      "country_code": "US",
+      "currency": "USD",
+      "name": "United States"
+    },
+    {
+      "code": "gb",
+      "country_code": "GB",
+      "currency": "GBP",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "au",
+      "country_code": "AU",
+      "currency": "AUD",
+      "name": "Australia"
+    },
+    {
+      "code": "ie",
+      "country_code": "IE",
+      "currency": "EUR",
+      "name": "Ireland"
+    },
+    {
+      "code": "it",
+      "country_code": "IT",
+      "currency": "EUR",
+      "name": "Italy"
+    },
+    {
+      "code": "fr",
+      "country_code": "FR",
+      "currency": "EUR",
+      "name": "France"
+    },
+    {
+      "code": "de",
+      "country_code": "DE",
+      "currency": "EUR",
+      "name": "Germany"
+    },
+    {
+      "code": "es",
+      "country_code": "ES",
+      "currency": "EUR",
+      "name": "Spain"
+    },
+    {
+      "code": "nl",
+      "country_code": "NL",
+      "currency": "EUR",
+      "name": "Netherlands"
+    },
+    {
+      "code": "nz",
+      "country_code": "NZ",
+      "currency": "NZD",
+      "name": "New Zealand"
+    }
+  ]
+}
