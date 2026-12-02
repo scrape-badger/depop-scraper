@@ -7,7 +7,7 @@
   "condition": "UsedCondition",
   "price": "59.99",
   "currency": "USD",
-  "availability": "InStock",
+  "availability": "SoldOut",
   "dispatch_time": "24 hours",
   "seller_username": "vintageinamerica",
   "images": [

@@ -274,7 +274,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/user-products.mjs) · [cURL](examples/curl/user-products.sh) · [Output sample](output-samples/user-products.json) (11 KB)
+[Node.js](examples/nodejs/user-products.mjs) · [cURL](examples/curl/user-products.sh) · [Output sample](output-samples/user-products.json) (10 KB)
 
 ### List markets
 
@@ -311,7 +311,7 @@ A real response from `GET /v1/depop/search`, trimmed to the first items of each 
     {
       "slug": "gs_viutagetees-vintage-olive-green-carhartt-active-8e33",
       "url": "https://www.depop.com/products/gs_viutagetees-vintage-olive-green-carhartt-active-8e33/",
-      "seller_username": "gs_viutagetees",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "12.00",
@@ -323,7 +323,7 @@ A real response from `GET /v1/depop/search`, trimmed to the first items of each 
     {
       "slug": "wa1psells-vintage-90s-distressed-carhartt-jacket-2c89",
       "url": "https://www.depop.com/products/wa1psells-vintage-90s-distressed-carhartt-jacket-2c89/",
-      "seller_username": "wa1psells",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "78.00",
@@ -336,7 +336,8 @@ A real response from `GET /v1/depop/search`, trimmed to the first items of each 
   "meta": {
     "result_count": 24,
     "page": 1,
-    "has_more": true
+    "has_more": true,
+    "next_cursor": "MnwyNHwxNzk2MTcwMDgw.BOOSTED_EXHAUSTED.0"
   },
   "market": "us",
   "query": "vintage carhartt jacket"

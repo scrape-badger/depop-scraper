@@ -2,6 +2,18 @@
   "username": "vintageinamerica",
   "products": [
     {
+      "slug": "vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e",
+      "url": "https://www.depop.com/products/vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e/",
+      "seller_username": "vintageinamerica",
+      "brand": null,
+      "size": "L",
+      "price": "59.99",
+      "original_price": null,
+      "currency": "USD",
+      "is_sold": false,
+      "image": "https://media-photos.depop.com/b1/377646649/5345397592_d71b3cf5545b47aeb9ded38adc642ccc/P1.jpg"
+    },
+    {
       "slug": "vtntageinamerica-carhartt-reworked-detroit-jacket-m-7a73",
       "url": "https://www.depop.com/products/vtntageinamerica-carhartt-reworked-detroit-jacket-m-7a73/",
       "seller_username": "vintageinamerica",
@@ -48,30 +60,6 @@
       "currency": "USD",
       "is_sold": false,
       "image": "https://media-photos.depop.com/b1/377646649/5265565550_6556ccc8cc0045cda9055145b98d43cc/P1.jpg"
-    },
-    {
-      "slug": "vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e",
-      "url": "https://www.depop.com/products/vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e/",
-      "seller_username": "vintageinamerica",
-      "brand": null,
-      "size": "L",
-      "price": "59.99",
-      "original_price": null,
-      "currency": "USD",
-      "is_sold": false,
-      "image": "https://media-photos.depop.com/b1/377646649/5345397592_d71b3cf5545b47aeb9ded38adc642ccc/P1.jpg"
-    },
-    {
-      "slug": "viktageinamerica-carhartt-reworked-acid-wash-detroit-jacket-5d0b",
-      "url": "https://www.depop.com/products/viktageinamerica-carhartt-reworked-acid-wash-detroit-jacket-5d0b/",
-      "seller_username": "vintageinamerica",
-      "brand": null,
-      "size": "M",
-      "price": "59.99",
-      "original_price": null,
-      "currency": "USD",
-      "is_sold": false,
-      "image": "https://media-photos.depop.com/b1/377646649/5328085447_064d61bba77a4b5bbe3e38ec0b9cadbc/P1.jpg"
     },
     {
       "slug": "vintageinameaica-carhartt-reworked-acid-wash-detroit-jacket-6b61",
@@ -279,9 +267,10 @@
     }
   ],
   "meta": {
-    "result_count": 23,
+    "result_count": 22,
     "page": 1,
-    "has_more": false
+    "has_more": false,
+    "next_cursor": null
   },
   "market": "us"
 }

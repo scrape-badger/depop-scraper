@@ -3,7 +3,7 @@
     {
       "slug": "gs_viutagetees-vintage-olive-green-carhartt-active-8e33",
       "url": "https://www.depop.com/products/gs_viutagetees-vintage-olive-green-carhartt-active-8e33/",
-      "seller_username": "gs_viutagetees",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "12.00",
@@ -15,7 +15,7 @@
     {
       "slug": "wa1psells-vintage-90s-distressed-carhartt-jacket-2c89",
       "url": "https://www.depop.com/products/wa1psells-vintage-90s-distressed-carhartt-jacket-2c89/",
-      "seller_username": "wa1psells",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "78.00",
@@ -27,7 +27,7 @@
     {
       "slug": "lottxkearn8-vintage-carhartt-j97-mos-moss-76d3",
       "url": "https://www.depop.com/products/lottxkearn8-vintage-carhartt-j97-mos-moss-76d3/",
-      "seller_username": "lottxkearn8",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "S",
       "price": "255.00",
@@ -39,7 +39,7 @@
     {
       "slug": "kasu9chh-vintage-carhartt-j97-dkb-detroit-2b15",
       "url": "https://www.depop.com/products/kasu9chh-vintage-carhartt-j97-dkb-detroit-2b15/",
-      "seller_username": "kasu9chh",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "164.50",
@@ -51,7 +51,7 @@
     {
       "slug": "slo6py_vtg-carhartt-jacket-size-xl-in-e8dc",
       "url": "https://www.depop.com/products/slo6py_vtg-carhartt-jacket-size-xl-in-e8dc/",
-      "seller_username": "slo6py_vtg",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "M, S",
       "price": "75.00",
@@ -63,7 +63,7 @@
     {
       "slug": "hortar476-carhartt-brown-jacket-size-l-ced5",
       "url": "https://www.depop.com/products/hortar476-carhartt-brown-jacket-size-l-ced5/",
-      "seller_username": "hortar476",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "55.00",
@@ -75,7 +75,7 @@
     {
       "slug": "b0yans4-vintage-2000s-carhartt-j139-denim-4e8f",
       "url": "https://www.depop.com/products/b0yans4-vintage-2000s-carhartt-j139-denim-4e8f/",
-      "seller_username": "b0yans4",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "1234.00",
@@ -87,7 +87,7 @@
     {
       "slug": "surf_essentiazs-stop-buying-read-description-grail-8255",
       "url": "https://www.depop.com/products/surf_essentiazs-stop-buying-read-description-grail-8255/",
-      "seller_username": "surf_essentiazs",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "S, L",
       "price": "1.99",
@@ -97,9 +97,21 @@
       "image": "https://media-photos.depop.com/r1/48684434/5320443811_90ddd60adffe4ac0a80160ea4a3002bf/P0.jpg"
     },
     {
+      "slug": "vtntageinamerica-carhartt-reworked-detroit-jacket-m-7a73",
+      "url": "https://www.depop.com/products/vtntageinamerica-carhartt-reworked-detroit-jacket-m-7a73/",
+      "seller_username": null,
+      "brand": "Carhartt",
+      "size": "M",
+      "price": "59.99",
+      "original_price": null,
+      "currency": "USD",
+      "is_sold": false,
+      "image": "https://media-photos.depop.com/b1/377646649/5345391949_4a0e7f6ccce04edb89ec8cf7f0d89746/P0.jpg"
+    },
+    {
       "slug": "diszn-vintage-90s-green-carhartt-hooded-4c45",
       "url": "https://www.depop.com/products/diszn-vintage-90s-green-carhartt-hooded-4c45/",
-      "seller_username": "diszn",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "150.00",
@@ -111,7 +123,7 @@
     {
       "slug": "v2ntagexresellz-carhartt-work-jacket-7634",
       "url": "https://www.depop.com/products/v2ntagexresellz-carhartt-work-jacket-7634/",
-      "seller_username": "v2ntagexresellz",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "Other",
       "price": "1.50",
@@ -123,7 +135,7 @@
     {
       "slug": "graycamd06-rare-vintage-carhartt-j130-active-0b57",
       "url": "https://www.depop.com/products/graycamd06-rare-vintage-carhartt-j130-active-0b57/",
-      "seller_username": "graycamd06",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "M",
       "price": "20.00",
@@ -135,7 +147,7 @@
     {
       "slug": "adrianazo7rilla_-vintage-carhartt-black-faded-jacket-c18c",
       "url": "https://www.depop.com/products/adrianazo7rilla_-vintage-carhartt-black-faded-jacket-c18c/",
-      "seller_username": "adrianazo7rilla_",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "85.00",
@@ -147,7 +159,7 @@
     {
       "slug": "yr3pvni-carhartt-kids-jacket-in-size-d56d",
       "url": "https://www.depop.com/products/yr3pvni-carhartt-kids-jacket-in-size-d56d/",
-      "seller_username": "yr3pvni",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XS",
       "price": "30.00",
@@ -157,21 +169,9 @@
       "image": "https://media-photos.depop.com/r1/42395764/5245119700_ea03988d84da49109e9af1c69d88585a/P0.jpg"
     },
     {
-      "slug": "viktageinamerica-carhartt-reworked-acid-wash-detroit-jacket-5d0b",
-      "url": "https://www.depop.com/products/viktageinamerica-carhartt-reworked-acid-wash-detroit-jacket-5d0b/",
-      "seller_username": "viktageinamerica",
-      "brand": "Carhartt",
-      "size": "L, M",
-      "price": "59.99",
-      "original_price": null,
-      "currency": "USD",
-      "is_sold": false,
-      "image": "https://media-photos.depop.com/b1/377646649/5328085447_064d61bba77a4b5bbe3e38ec0b9cadbc/P0.jpg"
-    },
-    {
       "slug": "watmrkakis-vintage-2000s-womans-tan-carhartt-d18d",
       "url": "https://www.depop.com/products/watmrkakis-vintage-2000s-womans-tan-carhartt-d18d/",
-      "seller_username": "watmrkakis",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "M",
       "price": "49.99",
@@ -183,7 +183,7 @@
     {
       "slug": "butterfree1004-carhartt-brown-duck-canvas-quilted-45dc",
       "url": "https://www.depop.com/products/butterfree1004-carhartt-brown-duck-canvas-quilted-45dc/",
-      "seller_username": "butterfree1004",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XXS, XS",
       "price": "50.00",
@@ -193,21 +193,9 @@
       "image": "https://media-photos.depop.com/r1/452788500/5370295024_00ee55b9290943b4a90c5241ec820936/P0.jpg"
     },
     {
-      "slug": "vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e",
-      "url": "https://www.depop.com/products/vintagepnamerica-carhartt-reworked-detroit-jacket-l-313e/",
-      "seller_username": "vintagepnamerica",
-      "brand": "Carhartt",
-      "size": "L",
-      "price": "59.99",
-      "original_price": null,
-      "currency": "USD",
-      "is_sold": false,
-      "image": "https://media-photos.depop.com/b1/377646649/5345397592_d71b3cf5545b47aeb9ded38adc642ccc/P0.jpg"
-    },
-    {
       "slug": "the4ripodtran-rare-vintage-carhartt-2010s-sherpa-2b77",
       "url": "https://www.depop.com/products/the4ripodtran-rare-vintage-carhartt-2010s-sherpa-2b77/",
-      "seller_username": "the4ripodtran",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "90.00",
@@ -219,7 +207,7 @@
     {
       "slug": "s3ate_y16-vintage-carhartt-fr-navy-detroit-ee9a",
       "url": "https://www.depop.com/products/s3ate_y16-vintage-carhartt-fr-navy-detroit-ee9a/",
-      "seller_username": "s3ate_y16",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "L",
       "price": "81.00",
@@ -229,21 +217,9 @@
       "image": "https://media-photos.depop.com/r1/466795602/5354536391_4c2915650e9a43b9b92bf6b4c1b8f20c/P0.jpg"
     },
     {
-      "slug": "tcbrewed-carhartt-womens-brown-sherpa-lined-cf1e",
-      "url": "https://www.depop.com/products/tcbrewed-carhartt-womens-brown-sherpa-lined-cf1e/",
-      "seller_username": "tcbrewed",
-      "brand": "Carhartt",
-      "size": "M",
-      "price": "70.00",
-      "original_price": null,
-      "currency": "USD",
-      "is_sold": false,
-      "image": "https://media-photos.depop.com/r1/51774604/5368209746_551e814c24a944b6ba57a86c41b31986/P0.jpg"
-    },
-    {
       "slug": "reewg-carhartt-brown-jacket-with-a-e192",
       "url": "https://www.depop.com/products/reewg-carhartt-brown-jacket-with-a-e192/",
-      "seller_username": "reewg",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "37.00",
@@ -255,7 +231,7 @@
     {
       "slug": "maoho_ee-carhartt-navy-blue-jacket-size-1c15",
       "url": "https://www.depop.com/products/maoho_ee-carhartt-navy-blue-jacket-size-1c15/",
-      "seller_username": "maoho_ee",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "M",
       "price": "80.00",
@@ -267,7 +243,7 @@
     {
       "slug": "__vintageshvp__-vintage-90s-carhartt-cactus-green-9c89",
       "url": "https://www.depop.com/products/__vintageshvp__-vintage-90s-carhartt-cactus-green-9c89/",
-      "seller_username": "__vintageshvp__",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "XL",
       "price": "202.30",
@@ -277,9 +253,21 @@
       "image": "https://media-photos.depop.com/b1/386457037/5342973209_e5045679513d46598b07075b2faff361/P0.jpg"
     },
     {
+      "slug": "dy1zn-vintage-90s-tan-carhartt-detroit-ccda",
+      "url": "https://www.depop.com/products/dy1zn-vintage-90s-tan-carhartt-detroit-ccda/",
+      "seller_username": null,
+      "brand": "Carhartt",
+      "size": "XL",
+      "price": "110.00",
+      "original_price": null,
+      "currency": "USD",
+      "is_sold": false,
+      "image": "https://media-photos.depop.com/b1/320504553/5303233859_473bbad95e35494bb0d94d53ea045bea/P0.jpg"
+    },
+    {
       "slug": "cestatms-carhartt-detroit-jacket-in-tan-e02d",
       "url": "https://www.depop.com/products/cestatms-carhartt-detroit-jacket-in-tan-e02d/",
-      "seller_username": "cestatms",
+      "seller_username": null,
       "brand": "Carhartt",
       "size": "M, L",
       "price": "80.00",
@@ -287,12 +275,25 @@
       "currency": "USD",
       "is_sold": false,
       "image": "https://media-photos.depop.com/r1/320834818/5339771355_bc9ea3a2b9b342b88d46b0c3ed0f2f2c/P0.jpg"
+    },
+    {
+      "slug": "tyber_simons_store-vintage-carhartt-aztec-jacket-vintage-a462",
+      "url": "https://www.depop.com/products/tyber_simons_store-vintage-carhartt-aztec-jacket-vintage-a462/",
+      "seller_username": null,
+      "brand": "Carhartt",
+      "size": "L",
+      "price": "650.00",
+      "original_price": null,
+      "currency": "USD",
+      "is_sold": false,
+      "image": "https://media-photos.depop.com/r1/53532627/5259567606_ed992f3785da4d0b89105476dcec84ae/P0.jpg"
     }
   ],
   "meta": {
     "result_count": 24,
     "page": 1,
-    "has_more": true
+    "has_more": true,
+    "next_cursor": "MnwyNHwxNzk2MTcwMDgw.BOOSTED_EXHAUSTED.0"
   },
   "market": "us",
   "query": "vintage carhartt jacket"
